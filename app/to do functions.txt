@@ -1,0 +1,13 @@
+CRUD
+get all the posts ✅
+get a particular post of id ✅
+create a post ✅
+update a post of a particular id✅
+delete a post of a particular id ✅
+
+
+-- local memory called all_posts =[{title, content, id}] ✅
+-- arrangement of the functions ( get the latest post) ✅
+-- error which will be HTTPEXCEPTION ✅
+-- change status code to 201 for created ✅
+-- update pydantic class for updating the post if nec ✅
